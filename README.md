@@ -1,10 +1,10 @@
-# ChainVote
+# VoteBox
 
 A decentralized voting dApp with proposals and vote tallying on Base (EVM) and Stacks blockchains.
 
 ## Overview
 
-ChainVote empowers communities to create proposals and vote on them transparently.
+VoteBox empowers communities to create proposals and vote on them transparently.
 
 ## Features
 
@@ -30,7 +30,7 @@ ChainVote empowers communities to create proposals and vote on them transparentl
 ## Smart Contracts
 
 ### Base Contract
-`ChainVote.sol`:
+`VoteBox.sol`:
 - `createProposal(string description)`
 - `vote(uint256 proposalId, bool support)`
 - `getProposal(uint256 proposalId)`

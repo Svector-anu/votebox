@@ -5,7 +5,7 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-    title: 'ChainVote - Decentralized Voting',
+    title: 'VoteBox - Decentralized Voting',
     description: 'Create and vote on proposals on Base and Stacks',
 }
 

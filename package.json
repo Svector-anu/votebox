@@ -1,5 +1,5 @@
 {
-  "name": "chainvote",
+  "name": "votebox",
   "version": "1.0.0",
   "private": true,
   "description": "Decentralized voting with proposals and vote tallying on Base and Stacks",
